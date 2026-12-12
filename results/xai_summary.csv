@@ -1,0 +1,9 @@
+,value
+coverage,1.0
+test_images,1582.0
+valid_maps,1582.0
+faithfulness_top_drop,0.38230395610956414
+faithfulness_random_drop,0.28068506570742496
+faithfulness_gap,0.10161889040213921
+stability,0.9905625632102611
+stability_evaluable_images,1582.0
